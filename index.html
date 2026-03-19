@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Borrowing System</title>
+
+  
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container py-5">
+
+   
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body d-flex justify-content-between align-items-center">
+            <h5 class="mb-0">Filter by Category</h5>
+            <select id="categoryFilter" class="form-select w-auto">
+                <option value="All">All</option>
+                <option value="Programming">Programming</option>
+                <option value="Design">Design</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+        </div>
+    </div>
+
+   
+    <div class="card shadow-sm mb-4">
+   
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover align-middle text-center">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>Quantity</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bookTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="card shadow-sm">
+        <div class="card-header bg-success text-white">
+            <h5 class="mb-0"> Borrowing Transactions</h5>
+        </div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped align-middle text-center">
+                    <thead class="table-success">
+                        <tr>
+                            <th>Transaction ID</th>
+                            <th>Book ID</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>Book to Borrow</th>
+                            <th>Borrower Name</th>
+                        </tr>
+                    </thead>
+                    <tbody id="transactionTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<script src="jquery.js"></script>
+<script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+<script src="Book.js"></script>
+<script src="Transaction.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
